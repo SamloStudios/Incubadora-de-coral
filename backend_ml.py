@@ -57,7 +57,7 @@ rf_model = joblib.load("trained_models/random_forest_corales.pkl")
 
 def clasificar_estado(vector):
     df_input = pd.DataFrame([vector], columns=['water', 'temp', 'luxes', 'ph'])
-    prediction = rf_model.predict(df_input)
+    prediction = rf_model.predict(df_input) # << -- Prediccion del modelo .pkl
     return str(prediction[0])
 
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
