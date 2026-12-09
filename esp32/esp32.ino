@@ -234,8 +234,6 @@ void loop() {
         Serial.print("MQTT Conectado: "); Serial.println(mqttClient.connected() ? "SI" : "NO");
       }
       
-      // Puedes agregar más comandos aquí (ej. cambiar txInterval o sampleInterval)
-      
     }
   }
 }
