@@ -65,7 +65,7 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
 API_KEY_ANDROID = os.getenv("API_KEY_ANDROID", "coral_android_2026")
 
 # Control de Cooldown (ej. 15 segundos entre alertas del mismo tipo)
-COOLDOWN_SEGUNDOS = 15
+COOLDOWN_SEGUNDOS = 360
 ultimo_envio_alerta = {}
 ultimo_estado_telemetria = {}  # Ultima lectura para GET /api/data y /api/predict
 
