@@ -200,7 +200,7 @@ void loop() {
     data["water_level"] = finalWaterLevel;
     data["temperature"] = digitTemp;
     data["ldr_raw"]     = finalLdr;
-    data["ph_level"]    = 7.2 // round(finalPh * 100.0) / 100.0;
+    data["ph_level"]    = 7.2; // round(finalPh * 100.0) / 100.0;
     doc["data"] = data;
 
     String jsonPayload = JSON.stringify(doc);
@@ -233,8 +233,6 @@ void loop() {
         Serial.print("IP Local: "); Serial.println(WiFi.localIP());
         Serial.print("MQTT Conectado: "); Serial.println(mqttClient.connected() ? "SI" : "NO");
       }
-      
-      // Puedes agregar más comandos aquí (ej. cambiar txInterval o sampleInterval)
       
     }
   }
